@@ -1,6 +1,6 @@
 TikTokInstall это бот, который берет ссылку из TikTok видео и присылает его без водяного знака.
 
-Стек
+Стеки:
 Python 3.10+, aiogram 3, aiohttp, yt-dlp, python-dotenv
 
 Как запустить?
