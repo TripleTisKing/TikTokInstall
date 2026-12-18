@@ -1,4 +1,4 @@
-TikTokInstall_Funny_bot это бот, который берет ссылку из TikTok видео и присылает его без водяного знака.
+TikTokInstall это бот, который берет ссылку из TikTok видео и присылает его без водяного знака.
 
 Стек
 Python 3.10+, aiogram 3, aiohttp, yt-dlp, python-dotenv
